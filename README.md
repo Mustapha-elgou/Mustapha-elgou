@@ -1,9 +1,9 @@
 <h1 align="center">Hi , I'm Essid Mustapha </h1>
 <h3 align="center">A passionate fullstack developer from Algeria</h3>
 
-- 🔭 I’m currently working on **mailing service**
+- 🔭 I’m currently working as Freelancer
 
-- 🌱 I’m currently learning **python and FLask**
+- 🌱 I’m currently learning **DevOps**
 
 - 📫 How to reach me **essidmustapha73@gmail.com**
 
